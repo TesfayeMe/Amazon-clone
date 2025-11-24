@@ -1,0 +1,80 @@
+.payment_header
+{
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    background-color: rgb(234, 237, 237);
+}
+.payment
+{
+    padding: 30px;
+}
+.flex{
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+ img{
+    width: 80px !important;
+ }
+ div{
+    height: auto !important;
+ }
+}
+.flex h3{
+    min-width: 300px;
+}
+.payment_card_container
+{
+    max-width: 350px;
+    width: 100%;
+}
+.card_error
+{
+    color: red;
+    font-weight: 700;
+    background-color: rgba(243, 52, 52, 0.144);
+    padding: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.payment_price > div
+{
+display: flex;
+font-size: 18px;
+padding-top: 20px;
+
+}
+.payment_details button{
+   margin-top: 15px;
+   width: 100%;
+   border: none;
+   background-color: rgba(255, 204, 128, 0.685);
+   border-radius: 5px;
+   padding: 8px 10px;
+   cursor: pointer;
+   font-size: 17px;
+   transition: .2s ease-in-out;
+}
+.payment_details button:hover{
+     background-color: rgb(255, 204, 128);
+}
+.loading
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    color: gray;
+}
+
+
+
+@media screen and (max-width: 768px){
+.flex{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}    
+}
